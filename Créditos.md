@@ -4,9 +4,12 @@ Este sistema fue creado por el grupo **Genezis** como parte de un proyecto final
 
 ### Integrantes:
 
-- Nicolás Fernández
-- [Compañero/a 2]
-- [Compañero/a 3]
-- [Compañero/a 4]
+- Brisa Salvatierra
+- Javier Quiroga
+- Fernando Alma
+- Gabriel Garino
+- Marcos Rodriguez
+- Luciano Cortez
+- Nicolas Fernandez
 
 Desarrollado entre mayo y junio de 2025.
